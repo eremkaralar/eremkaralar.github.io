@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://eremkaralar.github.io/sitemap.xml
