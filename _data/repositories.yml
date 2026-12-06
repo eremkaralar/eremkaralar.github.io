@@ -1,0 +1,5 @@
+# The GitHub stats card (github_users) is not used; the repositories page links to profiles instead.
+repo_description_lines_max: 2
+
+# Add repositories as "eremkaralar/<repo-name>" to show them as cards on the repositories page.
+github_repos: []

@@ -1,0 +1,109 @@
+# German version of _data/cv.yml, rendered on /de/experiences/ with the CV plugin's section templates.
+label: Data Scientist & Machine Learning Engineer
+location: Heidelberg, Deutschland
+summary: >-
+  Machine Learning Engineer und Data Scientist mit über 4 Jahren Erfahrung in Einzelhandel und Beratung: Nachfrageprognosen,
+  Kundensegmentierung und LLM-basierte Systeme. Derzeit M.Sc.-Student und ELIZA-Stipendiat an der Universität Heidelberg mit
+  Schwerpunkt auf Deep Learning, Computer Vision und generativen Modellen sowie Interesse an Anwendungen in den Lebenswissenschaften.
+present: heute
+headings:
+  contact: Kontakt
+  name: Name
+  title: Berufsbezeichnung
+  email: E-Mail
+  summary: Profil
+  experience: Berufserfahrung
+  education: Ausbildung
+  awards: Auszeichnungen
+  publications: Publikationen
+  skills: Kenntnisse
+  languages: Sprachen
+sections:
+  Experience:
+    - company: Boyner
+      url: https://www.boynergrup.com/en
+      position: Senior Data Scientist
+      location: Istanbul, Türkei
+      start_date: 2024-09
+      end_date: 2026-12
+      highlights:
+        - Leitung der End-to-End-Prognose von Lagerauffüllung und Logistik mit Deep-Learning- und Zeitreihenmodellen (Prophet, LSTM); Senkung der Lager- und Beratungskosten um fast 30 %
+        - Entwicklung eines Systems zur Zusammenfassung von Callcenter-Gesprächen (Whisper, PyAnnote-Diarisierung) mit 95 % schnellerer Bearbeitung als in der zuständigen Abteilung
+        - Analyse von Kundeninteraktionen mit LLMs und Emotionserkennung zur Verbesserung der Kundenzufriedenheitskennzahlen
+        - Leitung der bereichsübergreifenden Einführung skalierbarer Generative-AI-Lösungen (GPT-APIs, Prompt Engineering) auf Azure und Spark zur Automatisierung des Kundenservice
+    - company: Dogma Alares Consulting
+      url: https://dogmaalares.com/
+      position: Machine Learning Engineer
+      location: Istanbul, Türkei
+      start_date: 2023-02
+      end_date: 2024-06
+      highlights:
+        - Entwicklung und Deployment skalierbarer ML-Modelle und neuronaler Netze mit AWS und Docker, Erweiterung in Richtung LLMs
+        - "Clustering-basierte Segmentierungskampagne für einen der größten Einzelhändler der Türkei: +3 % Besucherfrequenz und 100.000 € Mehrumsatz in 5 Tagen"
+        - Umsatzprognose für Filialen mit synthetischen Daten und inflationsbereinigter Indexierung gegen Datenknappheit; 87 % höhere Prognosegenauigkeit auf Standortebene
+        - Entwicklung einer Java-CRUD-Anwendung und einer Daten-Streaming-Pipeline; 10 % kürzere Bearbeitungszeit für Sendungen
+    - company: Migros
+      url: https://www.migroskurumsal.com/en
+      position: Data Scientist
+      location: Istanbul, Türkei
+      start_date: 2021-11
+      end_date: 2022-06
+      highlights:
+        - "Zeitreihenmodelle (Ensembles, neuronale Netze) für saisonale Nachfrage; die Prognosen für den Neujahrswarenkorb trugen zu 3 % höherer Effizienz der Lieferkette und 7 % niedrigeren Logistikkosten bei"
+        - Verarbeitung und Visualisierung großer Einzelhandelsdaten mit SQL, Hadoop und Hive für KPI-Tracking und Modellierungspipelines
+    - company: PoiLabs – Technische Universität Istanbul
+      url: https://www.poilabs.com/en/
+      position: Praktikant Softwareentwicklung
+      location: Istanbul, Türkei
+      start_date: 2021-06
+      end_date: 2021-09
+      highlights:
+        - Vergleich von DBSCAN und K-Means auf Besucher-Trajektorien in Python als Grundlage für die Modellauswahl der Kern-Engine
+        - Filterung verrauschter Bewegungsdaten mit Pandas und Visualisierung von Besucherdichte und Bewegungsströmen mit Matplotlib und Seaborn
+  Education:
+    - studyType: M.Sc. Data and Computer Science, Universität Heidelberg
+      url: https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master
+      location: Heidelberg, Deutschland
+      start_date: 2026-10
+      end_date: heute
+      highlights:
+        - "ELIZA-Masterstipendium: forschungsorientierte Auszeichnung der vom DAAD geförderten Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA), die sieben deutsche ELLIS-Standorte verbindet"
+        - "Forschungsschwerpunkt: tiefe generative Modelle und große Sprachmodelle, Computer Vision und Zeitreihenanalyse für die Lebenswissenschaften"
+    - studyType: B.Sc. Computer Engineering, Galatasaray-Universität
+      url: https://bm.gsu.edu.tr/en
+      location: Istanbul, Türkei
+      start_date: 2017-09
+      end_date: 2022-08
+      highlights:
+        - "GPA 3,39/4,00 (deutsche Note 1,9), Drittbester des Jahrgangs"
+        - "Abschlussarbeit: Career Path Explanation and Trajectory Analysis Using Sequentialized CV Data; Vorhersage von Karrierewechseln mit 73 % Genauigkeit mittels Pattern Mining und ML"
+        - Vizepräsident von IEEE GSU; technische Ausbildung in einem frankophonen Umfeld
+  Awards:
+    - title: ELIZA-Masterstipendium
+      date: 2026-10
+      awarder: Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA)
+      url: https://eliza.school/
+      summary: Forschungsorientiertes Masterstipendium der vom DAAD geförderten Konrad Zuse School ELIZA, die sieben deutsche ELLIS-Standorte verbindet.
+  Publications:
+    - title: Determining Annual and Monthly Sales Targets for Stores and Product Categories in FMCG Retail
+      authors: [B. Mert, D. İ. Eskiocak, İ. Ü. Oğul, M. K. Aslan, E. Karalar]
+      publisher: "Intelligent and Fuzzy Systems (INFUS 2022), Lecture Notes in Networks and Systems, Bd. 505, S. 524–530, Springer"
+      releaseDate: 2022
+      url: https://doi.org/10.1007/978-3-031-09176-6_60
+      summary: Prognose von Umsatzzielen auf Filial- und Kategorieebene für Migros; Vergleich von Random Forest, LightGBM und Prophet.
+  Skills:
+    - name: Programmierung
+      keywords: "Python, SQL, Java, C, JavaScript, Swift, C++"
+    - name: ML & KI
+      keywords: "PyTorch, Deep Learning, Computer Vision, Generative AI, Diffusionsmodelle, Normalizing Flows, LLMs, Embedded ML, Modellquantisierung, Zeitreihenprognose, Ensemble-Methoden, Clustering, Prompt Engineering"
+    - name: Daten & Cloud
+      keywords: "Azure, AWS, Spark, Hadoop, Hive, Docker, Git, Pandas, Matplotlib, Seaborn, React"
+  Languages:
+    - name: Türkisch
+      summary: Muttersprache
+    - name: Englisch
+      summary: C2 (IELTS 7.5)
+    - name: Französisch
+      summary: B2 (DELF B2)
+    - name: Deutsch
+      summary: A2

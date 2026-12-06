@@ -1,0 +1,120 @@
+cv:
+  name: Erem Karalar
+  label: Data Scientist & Machine Learning Engineer
+  email: eremkaralar@hotmail.com
+  location: Heidelberg, Germany
+  image: ""
+  summary: >-
+    Machine learning engineer and data scientist with 4+ years of experience in retail and consulting, building demand forecasting,
+    customer segmentation and LLM-based systems. Currently an M.Sc. student and ELIZA scholar at Heidelberg University, focusing on
+    deep learning, computer vision and generative models, with an interest in life science applications.
+
+  social_networks:
+    - network: LinkedIn
+      username: eremkaralar
+    - network: GitHub
+      username: eremkaralar
+
+  sections:
+    Education:
+      - studyType: M.Sc. in Data and Computer Science, Heidelberg University
+        location: Heidelberg, Germany
+        url: https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master
+        start_date: 2026-10
+        end_date: present
+        highlights:
+          - "ELIZA Master's Scholarship: research-oriented award of the DAAD-funded Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA), connecting seven German ELLIS units"
+          - "Research focus: deep generative and large language models, computer vision and time-series analysis for the life sciences"
+
+      - studyType: B.Sc. in Computer Engineering, Galatasaray University
+        location: Istanbul, Türkiye
+        url: https://bm.gsu.edu.tr/en
+        start_date: 2017-09
+        end_date: 2022-08
+        highlights:
+          - "GPA 3.39/4.00 (1.9 on the German scale), ranked 3rd"
+          - "Thesis: Career Path Explanation and Trajectory Analysis Using Sequentialized CV Data; forecast career changes with 73% accuracy using pattern mining and ML"
+          - Vice President of IEEE GSU; technical education in a Francophone environment
+
+    Experience:
+      - company: Boyner
+        url: https://www.boynergrup.com/en
+        position: Senior Data Scientist
+        location: Istanbul, Türkiye
+        start_date: 2024-09
+        end_date: 2026-12
+        highlights:
+          - Led end-to-end stock replenishment and logistics forecasting with deep learning and time-series models (Prophet, LSTM), cutting inventory and consulting costs by nearly 30%
+          - Engineered a call center voice summarization system (Whisper, PyAnnote diarization) with 95% faster turnaround than the responsible department
+          - Applied LLMs and emotion detection to analyze customer interactions, improving customer satisfaction metrics
+          - Led cross-functional deployment of scalable Generative AI solutions (GPT APIs, prompt engineering) on Azure and Spark to automate customer service workflows
+
+      - company: Dogma Alares Consulting
+        url: https://dogmaalares.com/
+        position: Machine Learning Engineer
+        location: Istanbul, Türkiye
+        start_date: 2023-02
+        end_date: 2024-06
+        highlights:
+          - Built and deployed scalable machine learning models and neural networks using AWS and Docker, expanding into LLMs
+          - "Ran a clustering-based segmentation campaign for one of Turkey's largest retailers: +3% traffic and €100K additional revenue within 5 days"
+          - Created a store revenue forecaster using synthetic data and inflation-adjusted indexing to overcome data sparsity, improving location-level forecasting accuracy by 87%
+          - Developed a Java CRUD application and a data streaming pipeline, reducing shipment processing time by 10%
+
+      - company: Migros
+        url: https://www.migroskurumsal.com/en
+        position: Data Scientist
+        location: Istanbul, Türkiye
+        start_date: 2021-11
+        end_date: 2022-06
+        highlights:
+          - "Built time-series forecasting models (ensembles, neural networks) for seasonal demand; New Year's basket forecasts contributed to 3% higher supply chain efficiency and 7% lower logistics costs"
+          - Processed and visualized large-scale retail data with SQL, Hadoop and Hive to track KPIs and feed modeling pipelines
+
+      - company: PoiLabs – Istanbul Technical University
+        url: https://www.poilabs.com/en/
+        position: Software Developer Intern
+        location: Istanbul, Türkiye
+        start_date: 2021-06
+        end_date: 2021-09
+        highlights:
+          - Benchmarked DBSCAN against K-Means on visitor trajectories in Python, guiding model selection for the core engine
+          - Filtered noisy movement logs with Pandas and visualized crowd density and movement flows with Matplotlib and Seaborn
+
+    Awards:
+      - title: ELIZA Master's Scholarship
+        date: 2026-10
+        awarder: Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA)
+        url: https://eliza.school/
+        summary: Research-oriented master's scholarship of the DAAD-funded Konrad Zuse School ELIZA, which connects seven German ELLIS units.
+
+    Publications:
+      - title: Determining Annual and Monthly Sales Targets for Stores and Product Categories in FMCG Retail
+        authors:
+          - B. Mert
+          - D. İ. Eskiocak
+          - İ. Ü. Oğul
+          - M. K. Aslan
+          - E. Karalar
+        publisher: "Intelligent and Fuzzy Systems (INFUS 2022), Lecture Notes in Networks and Systems, vol. 505, pp. 524–530, Springer"
+        releaseDate: 2022
+        url: https://doi.org/10.1007/978-3-031-09176-6_60
+        summary: Store- and category-level sales target forecasting for Migros, comparing Random Forest, LightGBM and Prophet.
+
+    Skills:
+      - name: Programming
+        keywords: "Python, SQL, Java, C, JavaScript, Swift, C++"
+      - name: ML & AI
+        keywords: "PyTorch, Deep Learning, Computer Vision, Generative AI, Diffusion Models, Normalizing Flows, LLMs, Embedded ML, Model Quantization, Time-Series Forecasting, Ensemble Methods, Clustering, Prompt Engineering"
+      - name: Data & Cloud
+        keywords: "Azure, AWS, Spark, Hadoop, Hive, Docker, Git, Pandas, Matplotlib, Seaborn, React"
+
+    Languages:
+      - name: Turkish
+        summary: Native
+      - name: English
+        summary: C2 (IELTS 7.5)
+      - name: French
+        summary: B2 (DELF B2)
+      - name: German
+        summary: A2

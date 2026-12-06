@@ -1,0 +1,4 @@
+# Add venue abbreviations here to style the badges on the publications page.
+"INFUS":
+  url: https://link.springer.com/book/10.1007/978-3-031-09176-6
+  color: "#2f4a6b"

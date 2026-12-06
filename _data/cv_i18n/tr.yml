@@ -1,0 +1,109 @@
+# Turkish version of _data/cv.yml, rendered on /tr/experiences/ with the CV plugin's section templates.
+label: Veri Bilimci & Makine Öğrenmesi Mühendisi
+location: Heidelberg, Almanya
+summary: >-
+  Perakende ve danışmanlık alanlarında 4 yılı aşkın deneyime sahip makine öğrenmesi mühendisi ve veri bilimci: talep tahmini, müşteri
+  segmentasyonu ve LLM tabanlı sistemler. Şu anda Heidelberg Üniversitesi'nde yüksek lisans öğrencisi ve ELIZA bursiyeri; derin öğrenme,
+  bilgisayarlı görü ve üretici modellere odaklanıyor, yaşam bilimlerindeki uygulamalarla ilgileniyor.
+present: devam ediyor
+headings:
+  contact: İletişim Bilgileri
+  name: Ad
+  title: Unvan
+  email: E-posta
+  summary: Özet
+  experience: İş Deneyimi
+  education: Eğitim
+  awards: Ödüller
+  publications: Yayınlar
+  skills: Yetenekler
+  languages: Diller
+sections:
+  Experience:
+    - company: Boyner
+      url: https://www.boynergrup.com/
+      position: Kıdemli Veri Bilimci
+      location: İstanbul, Türkiye
+      start_date: 2024-09
+      end_date: 2026-12
+      highlights:
+        - Derin öğrenme ve zaman serisi modelleriyle (Prophet, LSTM) uçtan uca stok yenileme ve lojistik tahminini yönettim; stok ve danışmanlık maliyetlerini yaklaşık %30 azalttım
+        - Çağrı merkezi için ses özetleme sistemi geliştirdim (Whisper, PyAnnote diarizasyon); ilgili departmana göre %95 daha hızlı sonuç
+        - LLM'ler ve duygu tespiti ile müşteri etkileşimlerini analiz ederek müşteri memnuniyeti metriklerini iyileştirdim
+        - Müşteri hizmetleri süreçlerini otomatikleştirmek için Azure ve Spark üzerinde ölçeklenebilir üretken yapay zekâ çözümlerinin (GPT API'leri, prompt mühendisliği) departmanlar arası devreye alınmasını yönettim
+    - company: Dogma Alares Consulting
+      url: https://dogmaalares.com/
+      position: Makine Öğrenmesi Mühendisi
+      location: İstanbul, Türkiye
+      start_date: 2023-02
+      end_date: 2024-06
+      highlights:
+        - AWS ve Docker ile ölçeklenebilir makine öğrenmesi modelleri ve sinir ağları geliştirip devreye aldım, LLM'lere doğru genişlettim
+        - "Türkiye'nin en büyük perakendecilerinden biri için kümeleme tabanlı segmentasyon kampanyası: 5 günde %3 trafik artışı ve 100 bin € ek gelir"
+        - Veri seyrekliğini aşmak için sentetik veri ve enflasyona göre düzeltilmiş endeksleme kullanan bir mağaza gelir tahmin modeli geliştirdim; lokasyon bazında tahmin doğruluğunu %87 artırdım
+        - Bir Java CRUD uygulaması ve veri akışı (streaming) hattı geliştirerek sevkiyat işlem süresini %10 kısalttım
+    - company: Migros
+      url: https://www.migroskurumsal.com/
+      position: Veri Bilimci
+      location: İstanbul, Türkiye
+      start_date: 2021-11
+      end_date: 2022-06
+      highlights:
+        - "Mevsimsel talep için zaman serisi tahmin modelleri (topluluk yöntemleri, sinir ağları) geliştirdim; yılbaşı sepeti tahminleri tedarik zinciri verimliliğinde %3 artışa ve lojistik maliyetlerinde %7 düşüşe katkı sağladı"
+        - KPI takibi ve modelleme hatları için büyük ölçekli perakende verilerini SQL, Hadoop ve Hive ile işleyip görselleştirdim
+    - company: PoiLabs – İstanbul Teknik Üniversitesi
+      url: https://www.poilabs.com/en/
+      position: Yazılım Geliştirme Stajyeri
+      location: İstanbul, Türkiye
+      start_date: 2021-06
+      end_date: 2021-09
+      highlights:
+        - Ana motorun model seçimine yön vermek için ziyaretçi rotaları üzerinde DBSCAN ile K-Means'i Python'da karşılaştırdım
+        - Gürültülü hareket kayıtlarını Pandas ile filtreleyip kalabalık yoğunluğunu ve hareket akışlarını Matplotlib ve Seaborn ile görselleştirdim
+  Education:
+    - studyType: Data and Computer Science Yüksek Lisans (M.Sc.), Heidelberg Üniversitesi
+      url: https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master
+      location: Heidelberg, Almanya
+      start_date: 2026-10
+      end_date: devam ediyor
+      highlights:
+        - "ELIZA Yüksek Lisans Bursu: DAAD tarafından finanse edilen ve Almanya'daki yedi ELLIS birimini bir araya getiren Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA) tarafından verilen araştırma odaklı burs"
+        - "Araştırma odağı: yaşam bilimleri için derin üretici modeller ve büyük dil modelleri, bilgisayarlı görü ve zaman serisi analizi"
+    - studyType: Bilgisayar Mühendisliği Lisans (B.Sc.), Galatasaray Üniversitesi
+      url: https://bm.gsu.edu.tr/tr
+      location: İstanbul, Türkiye
+      start_date: 2017-09
+      end_date: 2022-08
+      highlights:
+        - "GNO 3,39/4,00 (Alman notuyla 1,9), bölüm üçüncüsü"
+        - "Bitirme tezi: Career Path Explanation and Trajectory Analysis Using Sequentialized CV Data; örüntü madenciliği ve makine öğrenmesiyle kariyer değişikliklerini %73 doğrulukla tahmin"
+        - IEEE GSÜ Başkan Yardımcısı; Frankofon bir ortamda teknik eğitim
+  Awards:
+    - title: ELIZA Yüksek Lisans Bursu
+      date: 2026-10
+      awarder: Konrad Zuse School of Excellence in Learning and Intelligent Systems (ELIZA)
+      url: https://eliza.school/
+      summary: DAAD tarafından finanse edilen ve Almanya'daki yedi ELLIS birimini bir araya getiren Konrad Zuse School ELIZA'nın araştırma odaklı yüksek lisans bursu.
+  Publications:
+    - title: Determining Annual and Monthly Sales Targets for Stores and Product Categories in FMCG Retail
+      authors: [B. Mert, D. İ. Eskiocak, İ. Ü. Oğul, M. K. Aslan, E. Karalar]
+      publisher: "Intelligent and Fuzzy Systems (INFUS 2022), Lecture Notes in Networks and Systems, cilt 505, s. 524–530, Springer"
+      releaseDate: 2022
+      url: https://doi.org/10.1007/978-3-031-09176-6_60
+      summary: Migros için mağaza ve kategori bazında satış hedefi tahmini; Random Forest, LightGBM ve Prophet karşılaştırması.
+  Skills:
+    - name: Programlama
+      keywords: "Python, SQL, Java, C, JavaScript, Swift, C++"
+    - name: Makine Öğrenmesi & Yapay Zekâ
+      keywords: "PyTorch, derin öğrenme, bilgisayarlı görü, üretken yapay zekâ, difüzyon modelleri, normalizing flows, LLM'ler, gömülü ML, model kuantizasyonu, zaman serisi tahmini, topluluk yöntemleri, kümeleme, prompt mühendisliği"
+    - name: Veri & Bulut
+      keywords: "Azure, AWS, Spark, Hadoop, Hive, Docker, Git, Pandas, Matplotlib, Seaborn, React"
+  Languages:
+    - name: Türkçe
+      summary: Ana dil
+    - name: İngilizce
+      summary: C2 (IELTS 7.5)
+    - name: Fransızca
+      summary: B2 (DELF B2)
+    - name: Almanca
+      summary: A2

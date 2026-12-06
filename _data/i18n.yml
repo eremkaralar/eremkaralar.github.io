@@ -1,0 +1,25 @@
+# Strings for the multilingual home pages (/, /de/, /fr/, /tr/).
+en:
+  prefix: ""
+  months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  updates: updates
+  publications: selected publications
+  contact_note: Email or LinkedIn are the best ways to reach me.
+de:
+  prefix: "/de"
+  months: [Jan., Feb., März, Apr., Mai, Juni, Juli, Aug., Sept., Okt., Nov., Dez.]
+  updates: Neuigkeiten
+  publications: Ausgewählte Publikationen
+  contact_note: Am besten erreichen Sie mich per E-Mail oder über LinkedIn.
+fr:
+  prefix: "/fr"
+  months: [janv., févr., mars, avr., mai, juin, juil., août, sept., oct., nov., déc.]
+  updates: Actualités
+  publications: Publications choisies
+  contact_note: Le plus simple pour me joindre est par e-mail ou sur LinkedIn.
+tr:
+  prefix: "/tr"
+  months: [Oca, Şub, Mar, Nis, May, Haz, Tem, Ağu, Eyl, Eki, Kas, Ara]
+  updates: Güncellemeler
+  publications: Seçilmiş yayınlar
+  contact_note: Bana ulaşmanın en kolay yolu e-posta veya LinkedIn.

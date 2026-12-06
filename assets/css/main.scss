@@ -1,0 +1,317 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * "Golden hour" site theme (local override)
+ *
+ * Everything above is a verbatim copy of al_folio_core's main.scss.
+ * The block below is this site's own theme. Its colors are sampled from the
+ * profile photo, a sunset over Heidelberg:
+ *   sky blue #9bacbe, peach #dfbfa4, gold #fdd26e, amber #feb739,
+ *   horizon orange #fea240, dusk silhouettes #1f2430.
+ * Light mode is the golden hour (warm cream, burnt orange, dusk blue);
+ * dark mode is the blue hour right after (night navy, amber, gold).
+ ******************************************************************************/
+
+:root {
+  --sunset-gradient: linear-gradient(90deg, #9bacbe 0%, #dfbfa4 30%, #fdd26e 55%, #feb739 75%, #fea240 100%);
+
+  --global-bg-color: #fbf6ee;
+  --global-code-bg-color: #f5ead9;
+  --global-text-color: #1f2430;
+  --global-text-color-light: #6b6258;
+  --global-theme-color: #a84f0a;
+  --global-hover-color: #2f4a6b;
+  --global-hover-text-color: #fbf6ee;
+  --global-footer-bg-color: #1f2430;
+  --global-footer-text-color: #c9c0b3;
+  --global-footer-link-color: #fdd26e;
+  --global-distill-app-color: #6b6258;
+  --global-divider-color: rgba(120, 80, 30, 0.16);
+  --global-card-bg-color: #fffaf2;
+  --global-highlight-color: #a84f0a;
+  --global-newsletter-bg-color: #fffaf2;
+  --global-newsletter-text-color: #1f2430;
+  --site-heading-color: #1f2430;
+  --site-selection-bg: #fdd26e;
+  --site-selection-text: #1f2430;
+  --site-date-color: #2f4a6b;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #13161e;
+  --global-code-bg-color: #1c2230;
+  --global-text-color: #ebe3d6;
+  --global-text-color-light: #a79e91;
+  --global-theme-color: #f2a541;
+  --global-hover-color: #fdd26e;
+  --global-hover-text-color: #13161e;
+  --global-footer-bg-color: #0d0f15;
+  --global-footer-text-color: #a79e91;
+  --global-footer-link-color: #fdd26e;
+  --global-distill-app-color: #a79e91;
+  --global-divider-color: #2a3140;
+  --global-card-bg-color: #1a1f2a;
+  --global-highlight-color: #f2a541;
+  --global-newsletter-bg-color: #1a1f2a;
+  --global-newsletter-text-color: #ebe3d6;
+  --site-heading-color: #f3ebdf;
+  --site-selection-bg: #f2a541;
+  --site-selection-text: #13161e;
+  --site-date-color: #9bacbe;
+}
+
+::selection {
+  background: var(--site-selection-bg);
+  color: var(--site-selection-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--site-heading-color);
+}
+
+// Whole name in bold, in the navbar and on the home page.
+.navbar-brand.title,
+.navbar-brand.title span,
+.post-title {
+  font-weight: 700 !important;
+}
+
+// Profile photo in its own column, next to the text instead of floating into it
+// (the layout used by many academic home pages). Wide screens: text | photo column,
+// the photo stays in view while scrolling. Narrow screens: photo centred above the text.
+.profile figure img,
+.profile figure img.z-depth-1 {
+  border-radius: 12px;
+  box-shadow: none !important;
+  outline: 1px solid var(--global-divider-color);
+  outline-offset: -1px;
+}
+
+@media (min-width: 992px) {
+  article:has(> .profile) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    column-gap: 3.5rem;
+    align-items: start;
+  }
+
+  article > .profile {
+    grid-column: 2;
+    grid-row: 1;
+    float: none !important;
+    width: auto !important;
+    margin: 0.4rem 0 0 !important;
+    position: sticky;
+    top: 5.5rem;
+  }
+
+  article > .profile + .clearfix {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 991.98px) {
+  article > .profile {
+    float: none !important;
+    width: 240px !important;
+    max-width: 75%;
+    margin: 0 auto 2rem !important;
+    text-align: center;
+  }
+}
+
+// No footer.
+footer {
+  display: none !important;
+}
+
+body {
+  padding-bottom: 3rem;
+}
+
+// ELIZA badge under the profile photo.
+.more-info .eliza-badge {
+  display: block;
+  margin-top: 1rem;
+}
+
+.more-info .eliza-badge img {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+}
+
+.more-info .eliza-caption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
+// Updates (news) dates in dusk blue, separated by a faint line.
+.news th {
+  color: var(--site-date-color);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.news tr + tr th,
+.news tr + tr td {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+// Section headings on the home page get a short sunset underline.
+article > h2,
+article > .clearfix > h2 {
+  margin-top: 2.5rem;
+}
+
+article > h2::after,
+article > .clearfix > h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-top: 0.4rem;
+  border-radius: 2px;
+  background: var(--sunset-gradient);
+}
+
+// Links: underline on hover instead of a filled block.
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+// The theme toggle is replaced by the language switch; the site follows the system light/dark setting.
+#light-toggle,
+.toggle-container {
+  display: none !important;
+}
+
+// Repositories page: profile cards for GitHub and Hugging Face.
+.repo-profiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.repo-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  transition: border-color 0.15s ease;
+}
+
+.repo-profile:hover {
+  border-color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.repo-profile-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--global-theme-color);
+}
+
+.repo-profile-handle {
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.repo-profile-desc {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+// Keep search before the language menu, so the menu sits where the theme toggle was.
+#navbar .nav-item:has(> #search-toggle) {
+  order: 1;
+}
+
+#navbar .nav-item.dropdown {
+  order: 2;
+}
+
+// Language menu (navbar dropdown, see _pages/language.md).
+#navbar .nav-item.dropdown > .dropdown-toggle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--global-theme-color);
+}
+
+#navbar .nav-item.dropdown .dropdown-menu {
+  min-width: 8.5rem;
+  padding: 0.35rem 0;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.35);
+}
+
+#navbar .nav-item.dropdown .dropdown-item {
+  padding: 0.35rem 1rem;
+  font-size: 0.9rem;
+  color: var(--global-text-color);
+  background: transparent;
+}
+
+#navbar .nav-item.dropdown .dropdown-item:hover,
+#navbar .nav-item.dropdown .dropdown-item.active {
+  color: var(--global-theme-color) !important;
+  background: transparent !important;
+  text-decoration: none;
+}
+
+#navbar .nav-item.dropdown .dropdown-item.active {
+  font-weight: 600;
+}
+
+.news.updates th {
+  width: 7.5rem;
+}
